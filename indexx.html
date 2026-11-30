@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedPoint — Запись к врачу онлайн</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+  
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="indexx.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Med<strong>Point</strong></span>
+            </a>
+            <div class="nav-actions">
+                <span id="user-greeting" class="user-badge"></span>
+                <a href="form.html" class="btn btn-primary">+ Новая запись</a>
+                <button id="logout-btn" class="btn btn-ghost">Выйти</button>
+            </div>
+        </div>
+    </header>
+
+   
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tag">Онлайн-регистратура 24/7</span>
+                <h1>Запишитесь на приём к специалисту за 1 минуту</h1>
+                <p>Выберите подходящего врача из списка ниже, укажите удобное время и получите электронный талон без очередей.</p>
+                
+                <div class="steps-bar">
+                    <div class="step active">
+                        <span class="step-num">1</span>
+                        <span>Выбор врача</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <span class="step-num">2</span>
+                        <span>Дата и время</span>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step">
+                        <span class="step-num">3</span>
+                        <span>Талон подтверждён</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <div id="alert-box" class="alert hidden"></div>
+
+      
+        <section class="section-block">
+            <div class="section-header">
+                <div>
+                    <h2>1. Наши специалисты</h2>
+                    <p class="subtitle">Нажмите «Выбрать врача», чтобы перейти к оформлению записи</p>
+                </div>
+                <div class="filter-group">
+                    <select id="specialty-filter" class="select-filter">
+                        <option value="all">Все специальности</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="doctors-grid" class="doctors-grid">
+               
+            </div>
+        </section>
+
+       
+        <section class="section-block">
+            <div class="section-header">
+                <div>
+                    <h2>2. Мои активные записи на приём</h2>
+                    <p class="subtitle">Вы можете перенести время приёма или отменить запись</p>
+                </div>
+            </div>
+
+            <div id="appointments-list" class="appointments-grid">
+            
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 MedPoint Clinic — Информационная система записи пациентов</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

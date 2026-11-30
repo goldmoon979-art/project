@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформление записи — MedPoint</title>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="indexx.html" class="brand">
+                <span class="brand-icon">+</span>
+                <span>Med<strong>Point</strong></span>
+            </a>
+            <div class="nav-actions">
+                <a href="indexx.html" class="btn btn-ghost">← Вернуться к выбору врача</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container form-page-wrapper">
+        <div class="booking-card">
+            <div class="booking-header">
+                <span class="step-badge">Шаг 2 из 2 • Оформление талона</span>
+                <h2 id="form-title">Запись на приём к врачу</h2>
+            </div>
+
+            <div id="alert-box" class="alert hidden"></div>
+
+            
+            <div id="selected-doctor-preview" class="doctor-preview-box hidden"></div>
+
+            <form id="appointment-form" class="styled-form">
+                <div class="form-group">
+                    <label for="doctor_id">Врач и специализация</label>
+                    <select id="doctor_id" required></select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="appointment_date">Дата приёма</label>
+                        <input type="date" id="appointment_date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointment_time">Выбранное время</label>
+                        <input type="text" id="appointment_time" readonly placeholder="Выберите слот ниже" required>
+                    </div>
+                </div>
+
+              
+                <div class="form-group">
+                    <label>Доступные слоты времени</label>
+                    <div class="time-slots" id="time-slots">
+                        <button type="button" class="slot-btn" data-time="09:00">09:00</button>
+                        <button type="button" class="slot-btn" data-time="09:30">09:30</button>
+                        <button type="button" class="slot-btn" data-time="10:00">10:00</button>
+                        <button type="button" class="slot-btn" data-time="11:30">11:30</button>
+                        <button type="button" class="slot-btn" data-time="14:00">14:00</button>
+                        <button type="button" class="slot-btn" data-time="15:00">15:00</button>
+                        <button type="button" class="slot-btn" data-time="16:30">16:30</button>
+                        <button type="button" class="slot-btn" data-time="17:30">17:30</button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="complaints">Причина обращения / жалобы</label>
+                    <textarea id="complaints" rows="3" placeholder="Опишите симптомы, цель консультации или пожелания..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary btn-lg">Подтвердить запись</button>
+                    <a href="indexx.html" class="btn btn-secondary">Отмена</a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
